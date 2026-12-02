@@ -71,16 +71,15 @@
     
     $content .= sprintf("\nComment: %s\n", $_REQUEST["comments"]);
     
+	// show confirmation on page
+	print "<h1>Thank you for Registering for ".$event_tools_event_name."</h1>\n";
+	print "You'll be receiving your layout assignments around the end of February.<br><br>\n";
+	print "The ".$event_tools_event_name." hosts and committee are looking forward to seeing you!\n";
+
     print "<pre>\n******\n";
     print $content;
     print "*******\n</pre>";
     
-	// show confirmation on page
-	print "<h1>Thank you for Registering for ".$event_tools_event_name."</h1>\n";
-	print "Your info has been emailed to ".$to.", stored and will be processed shortly.<br><br>\n";
-	print "You can expect to hear from us within the next few days, and if you think you've been forgotten or\n";
-	print "are being ignored, please feel free to send a direct email plea to ".$to." .<br><br>\n";
-
 	// end of code here
 
 // check that required values are present

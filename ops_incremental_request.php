@@ -168,7 +168,7 @@ while ($i < $num) {
 }
 
 
-// print the requests in pretty form
+// return the requests in pretty form for emailing or printing
 function pretty_print_requests($email) 
 {
 
@@ -213,7 +213,7 @@ function pretty_print_requests($email)
     return $retval;
 }
 
-// print the selected options in pretty form
+// print the selected options in pretty form for emailing or printing
 function pretty_print_options($email) 
 {
     global $event_tools_db_prefix;
